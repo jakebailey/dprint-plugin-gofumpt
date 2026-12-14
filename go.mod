@@ -3,7 +3,7 @@ module github.com/jakebailey/dprint-plugin-gofumpt
 go 1.27.0
 
 require (
-	github.com/buger/jsonparser v1.6.1
+	github.com/buger/jsonparser v1.7.0
 	mvdan.cc/gofumpt v0.12.0
 )
 
