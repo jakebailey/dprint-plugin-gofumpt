@@ -185,8 +185,8 @@ importers:
         specifier: ^26.6.5
         version: 26.6.5
       binaryen:
-        specifier: ^132.0.0
-        version: 132.0.0
+        specifier: ^134.0.0
+        version: 134.0.0
       dprint:
         specifier: ^0.64.1
         version: 0.64.1
@@ -528,8 +528,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  binaryen@132.0.0:
-    resolution: {integrity: sha512-4Usg7yEvwO3FMso3Oov6qkOOHSod1IEv+boKkh77kTljM+eNBouqCTbqWswGzbG+vDNO/b/v2C4gfEh1WgB9Lg==}
+  binaryen@134.0.0:
+    resolution: {integrity: sha512-iKmXcktGAG8SaA5fO89u/d+c4CI5cFttwa1jy092kLMaRsleMssPWa5cTDlc39iNVd5gzA+nv+ssqzR1eVUeJQ==}
     hasBin: true
 
   cac@7.1.0:
@@ -889,7 +889,7 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  binaryen@132.0.0: {}
+  binaryen@134.0.0: {}
 
   cac@7.1.0: {}
 
